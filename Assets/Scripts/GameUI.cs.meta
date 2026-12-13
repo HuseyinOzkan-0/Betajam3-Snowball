@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 912d11c2ffd535b40bfb0dd2f7d1dd0b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - font: {fileID: 12800000, guid: 5449c453e4d61e54c99addea062af1c0, type: 3}
+  - panelSprite: {instanceID: 0}
+  - cardSprite: {instanceID: 0}
+  - buttonSprite: {instanceID: 0}
+  - barBackgroundSprite: {instanceID: 0}
+  - healthFillSprite: {instanceID: 0}
+  - bossFillSprite: {instanceID: 0}
+  - crosshairSprite: {instanceID: 0}
+  - textMaterial: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
